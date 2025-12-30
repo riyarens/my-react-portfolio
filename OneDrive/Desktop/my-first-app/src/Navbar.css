@@ -1,0 +1,28 @@
+/* Navbar.css */
+.nav-bar {
+  display: flex;
+  justify_content: space-between;
+  align-items: center;
+  background-color: #242424;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.nav-logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links a {
+  color: #ddd;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #646cff; /* React Blue */
+}
